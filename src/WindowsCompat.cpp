@@ -12,4 +12,13 @@ int fopen_s(FILE** h, const char* fname, const char* mode)
     return *h == NULL ? 1 : 0;
 }
 
+void strncpy_s(char* dest, const char* src, size_t count)
+{
+    if (count == 0)
+        return;
+
+    strncpy(dest, src, count - 1);
+    dest[count - 1] = '\0';
+}
+
 #endif
