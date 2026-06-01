@@ -8,6 +8,7 @@
 *********************************************************************/
 #include <stdio.h>
 #include <stdlib.h>
+#include "WindowsCompat.h"
 #include "LSPEncoder.h"
 #include "LSPDecoder.h"
 #include "external/micromod/micromod.h"

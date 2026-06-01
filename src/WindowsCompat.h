@@ -7,12 +7,14 @@
 #define WINDOWS_COMPAT_H
 
 #include <stdio.h>
+#include <string.h>
 
 #ifdef MACOS_LINUX
 
 #define fprintf_s fprintf
 
 int fopen_s(FILE** h, const char* fname, const char* mode);
+void strncpy_s(char* dest, const char* src, size_t count);
 
 #endif
 

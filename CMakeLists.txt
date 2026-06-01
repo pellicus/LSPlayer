@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.20)
 
-project("LSPConvert" VERSION 1.25)
+project("LSPConvert" VERSION 1.31)
 
 set(SourceFiles
     src/LSPConvert.cpp
@@ -22,6 +22,8 @@ set(SourceFiles
     src/ValueEncoder.h
     src/WavWriter.cpp
     src/WavWriter.h
+    src/adpcm.cpp
+    src/adpcm.h
     src/crc32.cpp
     src/crc32.h
     src/external/micromod/micromod.cpp
